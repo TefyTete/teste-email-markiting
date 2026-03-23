@@ -1,0 +1,256 @@
+<mjml>
+<mj-body background-color="#f4f4f4" width="640px" >
+<mj-section background-color="#ffffff" padding="10px">
+    <mj-column>
+        <mj-text align="left" font-size="10px" color="#666666">
+           Snippet clicável com até 90 caracteres  <br/>                                                                                      View on Web
+            Adicione email@email.com.br aos seus contatos 
+        </mj-text>
+    
+    </mj-column>
+</mj-section>
+
+<mj-section background-color="#ffffff" >
+    <mj-column>
+        <mj-image src="images/logo.png" width="200px"  href="http://www.rockinshop.com.br/" />
+    </mj-column>    
+</mj-section>
+
+</mj-section>
+<mj-section background-color="#000000" padding="10px 0" border-left="10px solid #fff" border-right="10px solid #fff">
+    <mj-group>
+        <mj-column width="15%">
+            <mj-text align="center" color="#ffffff" font-size="14px">
+                <a href="http://www.rockinshop.com.br/men/" style="color:#fff; text-decoration: none;">
+                    MEN
+                </a>
+            </mj-text>
+        </mj-column>
+
+        <mj-column width="20%">
+            <mj-text align="center" color="#ffffff" font-size="14px">
+                <a href="http://www.rockinshop.com.br/woman/" style="color:#fff; text-decoration: none;">
+                    WOMAN
+                </a>
+            </mj-text>
+        </mj-column>
+
+        <mj-column width="35%">
+            <mj-text align="center" color="#ffffff" font-size="14px">
+                <a href="http://www.rockinshop.com.br/shoes-accessories/" style="color:#fff;text-decoration: none;">
+                    SHOES & ACCESSORIES
+                </a>
+            </mj-text>
+        </mj-column>
+
+        <mj-column width="30%">
+            <mj-text align="center" color="#ffffff" font-size="14px">
+                <a href="http://www.rockinshop.com.br/bags/" style="color:#fff; text-decoration: none;">
+                    BAGS & GEAR
+                </a>
+            </mj-text>
+        </mj-column>
+</mj-section>
+
+<mj-section border-left="10px solid #fff" border-right="10px solid #fff">
+    <mj-column>
+        <mj-image src="images/bannerPrincipal.png" href="http://www.rockinshop.com.br/sale/" />
+    </mj-column>
+</mj-section>
+
+<mj-section background-color="#ffffff" padding="20px 0" border-left="10px solid #fff" border-right="10px solid #fff">
+    <mj-column background-color="#eeeeee" border="5px solid #fff" padding="10px 5px">
+        <mj-text align="left" font-size="14px">
+           KOMONO Winston Gold Wood Watch  
+        </mj-text>
+        <mj-text align="left" font-size="12px" color="#999">
+            Online Only
+        </mj-text>
+        <mj-image src="images/produto1.png" padding="10px 0" />
+        <mj-text align="left">
+            <strong>R$ 90,00</strong>
+        </mj-text>
+        <mj-image src="images/botaoProduto1.png" align="left" href="http://www.rockinshop.com.br/shop/" />
+    </mj-column>
+    <mj-column background-color="#eeeeee" border="5px solid #fff" padding="10px 5px">
+        <mj-text align="left" font-size="14px">
+          Icon Brand Mega<br />Mix Necklace
+        </mj-text>
+        <mj-text align="left" font-size="12px" color="#999">
+            Online Only
+        </mj-text>
+        <mj-image src="images/produto2.png" padding="10px 0" />
+        <mj-text align="left">
+            <strong>R$ 25,00</strong>
+        </mj-text>
+        <mj-image src="images/botaoProduto2.png" align="left" href="http://www.rockinshop.com.br/shop/" />
+        </mj-button>
+    </mj-column>
+    <mj-column background-color="#eeeeee" border="5px solid #fff" padding="10px 5px">
+        <mj-text align="left" font-size="14px">
+          Ray-Ban Classic<br />Gold Wood Watch
+        </mj-text>
+        <mj-text align="left" font-size="12px" color="#999">
+            Online Only
+        </mj-text>
+        <mj-image src="images/produto3.png" padding="10px 0" />
+        <mj-text align="left">
+            <strong>R$ 150,00</strong>
+        </mj-text>
+         <mj-image src="images/botaoProduto1.png" align="left" href="http://www.rockinshop.com.br/shop/" />
+    </mj-column>
+
+    
+</mj-section>
+
+<mj-section background-color="#3ad695" border-left="10px solid #fff" border-right="10px solid #fff">
+    <mj-column>
+        <mj-text color="#ffffff" font-weight="Abel" font-size="16px">
+            NEW ARRIVALS
+        </mj-text>    
+    </mj-column>
+</mj-section>
+<mj-section background-color="#eee" padding="20px"border-left="10px solid #fff" border-right="10px solid #fff">
+      
+      <mj-column width="50%">
+        <mj-image src="images/banner2.png" />
+      </mj-column>
+
+      
+      <mj-column width="50%" vertical-align="bottom">
+        <mj-text font-size="16px" font-weight="bold">
+          CPO 9" Crosby <br/> Printed Chino Short
+        </mj-text>
+
+        <mj-text font-size="14px">
+          CPO is informed by the functionality of the past and devoted to
+          creating practical modern menswear. Their garments are designed with
+          simple utility and thoughtful construction.
+        </mj-text>
+
+        <mj-spacer height="40px" />
+
+        <mj-table>
+          <tr>
+            <td style="font-size: 14px">
+              <strong>R$ 90,00</strong>
+            
+            </td>
+            <td align="right" >
+             <img src="images/botaoBanner2.png" align="left" href="http://www.rockinshop.com.br/shop/" width="140px" height="50px" />
+            </td>
+          </tr>
+        </mj-table>
+      </mj-column>
+</mj-section>
+    
+
+<mj-section padding="0" background-url="images/banner3.png" background-repeat="no-repeat" border-left="10px solid #fff" border-right="10px solid #fff">
+    <mj-column width="50%">
+        <mj-spacer height="90px" />
+            <mj-image src="images/botao-jackets.png"  width="150px"
+            href="http://www.rockinshop.com.br/jackets/"/>
+               
+            
+    </mj-column>
+    <mj-column width="50%">
+        <mj-spacer height="230px" />
+            <mj-image src="images/botao-jackets.png"  width="150px"
+            href="http://www.rockinshop.com.br/jackets/"/>
+            
+         <mj-spacer height="100px"/>
+    </mj-column>
+</mj-section>
+   
+</mj-section> 
+
+    
+</mj-section>
+<mj-section background-color="#000000" padding="10px 0"border-left="10px solid #fff" border-right="10px solid #fff">
+    <mj-group>
+        <mj-column width="15%">
+            <mj-text align="center" color="#ffffff" font-size="14px">
+                <a href="http://www.rockinshop.com.br/men/" style="color:#fff; text-decoration: none;">
+                    MEN
+                </a>
+            </mj-text>
+        </mj-column>
+
+        <mj-column width="20%">
+            <mj-text align="center" color="#ffffff" font-size="14px">
+                <a href="http://www.rockinshop.com.br/woman/" style="color:#fff; text-decoration: none;">
+                    WOMAN
+                </a>
+            </mj-text>
+        </mj-column>
+
+        <mj-column width="35%">
+            <mj-text align="center" color="#ffffff" font-size="14px">
+                <a href="http://www.rockinshop.com.br/shoes-accessories/" style="color:#fff;text-decoration: none;">
+                    SHOES & ACCESSORIES
+                </a>
+            </mj-text>
+        </mj-column>
+
+        <mj-column width="30%">
+            <mj-text align="center" color="#ffffff" font-size="14px">
+                <a href="http://www.rockinshop.com.br/bags/" style="color:#fff; text-decoration: none;">
+                    BAGS & GEAR
+                </a>
+            </mj-text>
+        </mj-column>
+
+       
+         
+    </mj-group>
+</mj-section>
+<mj-section background-color="#ffffff" padding="20px"border-left="10px solid #fff" border-right="10px solid #fff">
+    <mj-column>
+        <mj-text align="center" color="#3ad695" font-size="20px" >
+            STAY CONNECTED WITH US
+        </mj-text>
+        <mj-social icon-size="40px">
+            <mj-social-element src="images/facebook.png" href="https://facebook.com" padding="0 20px" />
+            <mj-social-element src="images/twitter.png" href="https://twitter.com" padding="0 20px" />
+            <mj-social-element src="images/instagram.png" href="https://instagram.com" padding="0 20px" />
+            <mj-social-element src="images/youtube.png" href="https://youtube.com" padding="0 20px" />
+        </mj-social>
+    </mj-column>
+</mj-section>
+
+<mj-section >
+    <mj-column>
+        <mj-image src="images/lines.png" >
+</mj-column>
+     
+</mj-section>
+<mj-section background-color="#ffffff" padding="20px">
+    <mj-column>
+        <mj-text font-family="Arial" font-size="10px" color="#666666" align="left" line-height="18px">
+            This is Photoshop's version of Lorem Ipsum. 
+            Proin gravida nibh vel velit auctor aliquet. Aenean 
+            sollicitudin, lorem quis bibendum auctor, nisi elit consequat ipsum, nec sagittis sem nibh id elit. 
+            Duis sed odio sit amet nibh vulputate cursus a sit amet mauris. Morbi accumsan ipsum velit. Nam nec tellus a odio tincidunt auctor a ornare odio. 
+            Sed non mauris vitae erat consequat auctor eu in elit.
+        </mj-text>
+
+        <mj-spacer height="20px" />
+
+        <mj-text align="center" font-family="Arial" font-size="10px" color="#666666">
+            <a href="http://www.rockinshop.com.br/shop/" style="color:#666666; text-decoretion:none;">
+                View Online
+            </a>
+            &nbsp;|&nbsp
+            <a href="http://www.rockinshop.com.br/shop/" style="color:#666666; text-decoretion:none;">
+               Unsubscribe
+            </a>
+
+        </mj-text>
+
+    </mj-column>
+</mj-section>
+
+
+</mj-body>
+
+</mjml>
